@@ -1,0 +1,7 @@
+# ASR arms. Needs reachable model weights and, above whisper-tiny, a GPU.
+# For CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+transformers>=4.40
+datasets>=2.18
+soundfile>=0.12
+librosa>=0.10
